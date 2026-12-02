@@ -1,0 +1,44 @@
+FILENAME: `OmniOps/winddown/mainnet_v3_winddown_pause_zero_fees.json`
+MULTISIG: `multisigs/dao (mainnet:0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f)`
+COMMIT: `562ed64038f67fde3c8a80f03ef9c0733a6ea40b`
+CHAIN(S): `mainnet`
+TENDERLY: [`🟩 SUCCESS`](https://www.tdly.co/shared/simulation/9f99198e-f4eb-4927-8061-6ab0a2498fd3)
+
+```
++-----------------------+---------------+--------------------------------------------+-----------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------+-----+----------+
+| function              | caller_name   | caller_address                             | fx_paths                                                                                                  | action_ids                                                         | bip | tx_index |
++-----------------------+---------------+--------------------------------------------+-----------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------+-----+----------+
+| Authorizer/grantRole  | multisigs/dao | 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f | 20241204-v3-vault/VaultAdmin/pauseVault()                                                                 | 0x461c5a059d49bcf53ff00ff0d6fe644f40cc96ff9f6012e75ea70824dba5f886 | N/A |    0     |
+| Authorizer/grantRole  | multisigs/dao | 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f | 20241204-v3-vault/VaultAdmin/pauseVaultBuffers()                                                          | 0xe80d721d89f2236e9428bfba076cbbbb355faeb9d9b97b49890ebcf930d05bc9 | N/A |    1     |
+| Authorizer/grantRole  | multisigs/dao | 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f | 20250214-v3-protocol-fee-controller-v2/ProtocolFeeController/setGlobalProtocolSwapFeePercentage(uint256)  | 0xe514c4844d51db5976965d920621cc6b06d82b326c4aa9378c581f6f599127b3 | N/A |    2     |
+| Authorizer/grantRole  | multisigs/dao | 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f | 20250214-v3-protocol-fee-controller-v2/ProtocolFeeController/setGlobalProtocolYieldFeePercentage(uint256) | 0xe438e214335740a99a96051b910141e28a247536c13657f84f4347ee29692ad4 | N/A |    3     |
+| Authorizer/revokeRole | multisigs/dao | 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f | 20241204-v3-vault/VaultAdmin/pauseVault()                                                                 | 0x461c5a059d49bcf53ff00ff0d6fe644f40cc96ff9f6012e75ea70824dba5f886 | N/A |    8     |
+| Authorizer/revokeRole | multisigs/dao | 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f | 20241204-v3-vault/VaultAdmin/pauseVaultBuffers()                                                          | 0xe80d721d89f2236e9428bfba076cbbbb355faeb9d9b97b49890ebcf930d05bc9 | N/A |    9     |
+| Authorizer/revokeRole | multisigs/dao | 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f | 20250214-v3-protocol-fee-controller-v2/ProtocolFeeController/setGlobalProtocolSwapFeePercentage(uint256)  | 0xe514c4844d51db5976965d920621cc6b06d82b326c4aa9378c581f6f599127b3 | N/A |    10    |
+| Authorizer/revokeRole | multisigs/dao | 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f | 20250214-v3-protocol-fee-controller-v2/ProtocolFeeController/setGlobalProtocolYieldFeePercentage(uint256) | 0xe438e214335740a99a96051b910141e28a247536c13657f84f4347ee29692ad4 | N/A |    11    |
++-----------------------+---------------+--------------------------------------------+-----------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------+-----+----------+
+```
+FILENAME: `OmniOps/winddown/mainnet_v3_winddown_pause_zero_fees.json`
+MULTISIG: `multisigs/dao (mainnet:0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f)`
+COMMIT: `562ed64038f67fde3c8a80f03ef9c0733a6ea40b`
+CHAIN(S): `mainnet`
+TENDERLY: [`🟩 SUCCESS`](https://www.tdly.co/shared/simulation/9f99198e-f4eb-4927-8061-6ab0a2498fd3)
+
+```
++-------------------------------------+-----------------------------------------------------------------------------------------------------------+-------+---------------------------------+------------+----------+
+| fx_name                             | to                                                                                                        | value | inputs                          | bip_number | tx_index |
++-------------------------------------+-----------------------------------------------------------------------------------------------------------+-------+---------------------------------+------------+----------+
+| pauseVault                          | 0xbA1333333333a1BA1108E8412f11850A5C319bA9 (20241204-v3-vault/Vault)                                      | 0     | "0x9e0879c2"                    | N/A        |   N/A    |
+| pauseVaultBuffers                   | 0xbA1333333333a1BA1108E8412f11850A5C319bA9 (20241204-v3-vault/Vault)                                      | 0     | "0xe085c5a8"                    | N/A        |   N/A    |
+| setGlobalProtocolSwapFeePercentage  | 0x212F884252792ebaaA811FB0678444b21c7C2879 (20250214-v3-protocol-fee-controller-v2/ProtocolFeeController) | 0     | {                               | N/A        |   N/A    |
+|                                     |                                                                                                           |       |   "newProtocolFeePercentage": [ |            |          |
+|                                     |                                                                                                           |       |     "0"                         |            |          |
+|                                     |                                                                                                           |       |   ]                             |            |          |
+|                                     |                                                                                                           |       | }                               |            |          |
+| setGlobalProtocolYieldFeePercentage | 0x212F884252792ebaaA811FB0678444b21c7C2879 (20250214-v3-protocol-fee-controller-v2/ProtocolFeeController) | 0     | {                               | N/A        |   N/A    |
+|                                     |                                                                                                           |       |   "newProtocolFeePercentage": [ |            |          |
+|                                     |                                                                                                           |       |     "0"                         |            |          |
+|                                     |                                                                                                           |       |   ]                             |            |          |
+|                                     |                                                                                                           |       | }                               |            |          |
++-------------------------------------+-----------------------------------------------------------------------------------------------------------+-------+---------------------------------+------------+----------+
+```
