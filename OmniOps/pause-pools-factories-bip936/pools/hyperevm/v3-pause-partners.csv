@@ -1,0 +1,4 @@
+pool,name,factory,tvl_usd,unpriced,pause_manager,pause_window_end,balances
+0xc5619cfcce9fae18eda1d1e923aa1fdea42d93b7,USDp-csbUSDC,20260117-v3-stable-surge-pool-factory-v3/StableSurgePoolFactory,321831,,0x0000000000000000000000000000000000000000,2099-12-19,"213,980.67 USDp; 101,615.80 eUSDC-3"
+0xa120f5789f914766cb4b44b83b545925b443f642,Balancer tHYPE-HyperLend kHYPE,20260117-v3-stable-surge-pool-factory-v3/StableSurgePoolFactory,61542,tHYPE,0x8ab0eb1314ffa9636b941e0d1c5805dec905b29a,2099-12-19,"848.11 stathHyperEvmkHYPEv2; 1,120.77 tHYPE"
+0xe0230147ebf010b40869e27c8fab6d38a6647472,Balancer AutoRange TREE-tHYPE,20260428-v3-reclamm-pool-v3/ReClammPoolFactory,0,tHYPE,0x0000000000000000000000000000000000000000,2100-04-16,0.00 TREE; 0.00 tHYPE

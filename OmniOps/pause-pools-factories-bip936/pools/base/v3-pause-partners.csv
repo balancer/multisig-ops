@@ -1,0 +1,5 @@
+pool,name,factory,tvl_usd,unpriced,pause_manager,pause_window_end,balances
+0xb7b8b3afc010169779c5c2385ec0eb0477fe3347,Balancer rETH-Aave wETH,20250324-v3-stable-pool-v2/StablePoolFactory,56978,,0x0000000000000000000000000000000000000000,2029-02-27,19.00 rETH; 10.53 waBasWETH
+0x2be9d6899432e988a8b71eb80ee29a49521e2cba,tETH waBaswstETH,20250404-v3-stable-surge-pool-factory-v2/StableSurgePoolFactory,5582,,0x8ab0eb1314ffa9636b941e0d1c5805dec905b29a,2029-03-14,0.59 waBaswstETH; 2.00 tETH
+0xff3b04ca06b45e1e28a1c64cc968d343abcdd84c,sr-hBTC/cbBTC,20260126-v3-gyro-eclp-v2/GyroECLPPoolFactory,244,,0x82eece4a736db0767370d2dffde9bdf6e38aaeb8,2100-01-02,0.00 sr-hBTC; 0.00 cbBTC
+0x19e3e19945e7fd2a7856824c595981c7fe450bb5,Balancer 80PRL 20WETH,20241205-v3-weighted-pool/WeightedPoolFactory,7,PRL,0x0000000000000000000000000000000000000000,2028-12-31,"0.00 WETH; 29,464.23 PRL"

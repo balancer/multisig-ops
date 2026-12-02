@@ -1,0 +1,13 @@
+pool,name,factory,api_tvl_usd,total_supply,paused
+0xcc53c20ad428359fbaef29684dd2c9b55f378ce6,Balancer LBTC/wBTC,20240223-composable-stable-pool-v6/ComposableStablePoolFactory,265026.78,2596148429267418.0,True
+0x7c86a44778c52a0aad17860924b53bf3f35dc932,Balancer 80MODE/20wETH,20230320-weighted-pool-v4/WeightedPoolFactory,554.66,344471.2086567203,False
+0xd1dbea51c7f23f61d020e2602d0d157d132faafc,50OLAS-50USDC,20230320-weighted-pool-v4/WeightedPoolFactory,19.0,85.36680278619893,False
+0xcf376bc82686be7f88fa8936c18c62a2f11c4003,Balancer 80MODE/20ezETH,20230320-weighted-pool-v4/WeightedPoolFactory,16.5,13303.527427901743,False
+0xa4781148e4a8a0903d795464e5c206a7f33851ba,Balancer 80MODE/20USDC,20230320-weighted-pool-v4/WeightedPoolFactory,11.32,42161.03043984691,False
+0x4b9413ea34169d4f79b3601e92aa18c5e9d41364,Balancer 50wETH/50USDC,20230320-weighted-pool-v4/WeightedPoolFactory,4.04,0.09900950743514514,False
+0x4720ab81a4fe65fb052d8f41c27578921a3c24d8,50ezETH-50USDC,20230320-weighted-pool-v4/WeightedPoolFactory,0.01,3.770597677636e-06,False
+0x293f8cb2d08f8215f06b9d8b8e31d841e47a2358,Balancer stUSD/USDC,20240223-composable-stable-pool-v6/ComposableStablePoolFactory,,0.0,True
+0xbd96cc5c22c673e4bf5122367368d53ba621524e,Balancer oBTC/uBTC,20240223-composable-stable-pool-v6/ComposableStablePoolFactory,,0.0,True
+0xbabc81866072c2ed4821f07b113165758a684a0a,Balancer oBTC/oBTC.x,20240223-composable-stable-pool-v6/ComposableStablePoolFactory,,0.0,True
+0x218aebfe4bb58ef1f898b1a9706943167d8ac3ea,Balancer LBTC/wBTC,20240223-composable-stable-pool-v6/ComposableStablePoolFactory,,0.0,True
+0x6e822f96da9ce9681f4ad56baec329b11eae5bd5,Balancer LBTC/wBTC,20240223-composable-stable-pool-v6/ComposableStablePoolFactory,0.0,2596148429267414.0,True

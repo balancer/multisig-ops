@@ -1,0 +1,2 @@
+pool,name,factory,api_tvl_usd,total_supply,pause_window_end
+0x760b30eb4be3ccd840e91183e33e2953c6a31253,FRAX/USDe/DAI/USDT/USDC ,20240223-composable-stable-pool-v6/ComposableStablePoolFactory,9.26,2596148429266923.0,2028-05-19

@@ -1,0 +1,3 @@
+pool,name,factory,tvl_usd,unpriced,pause_manager,pause_window_end,balances
+0x5418a64e0cdb20548acb394f5d00a089baf02161,Balancer rETH-Aave wETH,20250324-v3-stable-pool-v2/StablePoolFactory,50701,,0x0000000000000000000000000000000000000000,2029-02-27,8.39 waArbWETH; 17.68 rETH
+0x412d928c31b82b78ccb8b04aa8bfcdadb9236fc6,tETH waArbwstETH,20250404-v3-stable-surge-pool-factory-v2/StableSurgePoolFactory,3041,,0x8ab0eb1314ffa9636b941e0d1c5805dec905b29a,2029-03-14,1.09 tETH; 0.33 waArbwstETH

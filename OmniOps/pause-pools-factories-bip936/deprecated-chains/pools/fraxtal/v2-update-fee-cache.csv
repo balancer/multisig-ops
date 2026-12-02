@@ -1,0 +1,2 @@
+pool,name,factory,api_tvl_usd,total_supply,swap_fee_cache,yield_fee_cache,paused
+0x1570315476480fa80cec1fff07a20c1df1adfd53,Balancer sFRAX/sfrxETH,20230320-weighted-pool-v4/WeightedPoolFactory,5291.0,103.74887049088412,0.5,0.5,False

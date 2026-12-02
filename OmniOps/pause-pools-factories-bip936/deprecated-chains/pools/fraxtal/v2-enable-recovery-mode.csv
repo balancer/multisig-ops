@@ -1,0 +1,4 @@
+pool,name,factory,api_tvl_usd,total_supply,paused
+0x1570315476480fa80cec1fff07a20c1df1adfd53,Balancer sFRAX/sfrxETH,20230320-weighted-pool-v4/WeightedPoolFactory,5291.0,103.74887049088412,False
+0xaf125dc597aeac3d3f9f467584275bfaa8b9c08d,Balancer 50wfrxETH/50USDC,20230320-weighted-pool-v4/WeightedPoolFactory,124.97,2.6122432440161196,False
+0x760b30eb4be3ccd840e91183e33e2953c6a31253,FRAX/USDe/DAI/USDT/USDC ,20240223-composable-stable-pool-v6/ComposableStablePoolFactory,9.26,2596148429266923.0,False

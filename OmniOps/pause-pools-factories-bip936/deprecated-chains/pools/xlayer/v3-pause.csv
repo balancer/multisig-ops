@@ -1,0 +1,5 @@
+pool,name,factory,api_tvl_usd,total_supply,pause_window_end,pause_manager,in_recovery
+0x6a1e1a96d260672c71e6a5a3aeedc5a39c2d6573,Stable USDG-USDT,20250324-v3-stable-pool-v2/StablePoolFactory,1.0,1.0,2029-10-09,0x082f554a92da8311a8b6c62ba432b24f33790458,False
+0x089664b3b67ad603cd45659f21b51d2b3305a502,Weighted USDT-xbtc,20241205-v3-weighted-pool/WeightedPoolFactory,0.76,0.001511621645783066,2029-10-09,0x082f554a92da8311a8b6c62ba432b24f33790458,False
+0xcd82a5014890e36a95194b35ef1bea2bb0759c4a,Stable USDG-USDT,20250324-v3-stable-pool-v2/StablePoolFactory,,0.0,2029-10-09,0x082f554a92da8311a8b6c62ba432b24f33790458,False
+0xda6d7e949309eeb3cfed8779ad934bfb2889eacc,DO NOT USE - Mock LBP,20260501-v3-liquidity-bootstrapping-pool-v4/LBPoolFactory,,0.0,2100-04-16,0x0000000000000000000000000000000000000000,False
