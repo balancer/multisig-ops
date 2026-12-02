@@ -1,0 +1,15 @@
+FILENAME: `BIPs/2026-W44/revoke-fee-bot-perms-mainnet.json`
+MULTISIG: `multisigs/dao (mainnet:0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f)`
+COMMIT: `9cf00019888b4dc358273fc0a1ac546798a866dd`
+CHAIN(S): `mainnet`
+TENDERLY: [`🟩 SUCCESS`](https://www.tdly.co/shared/simulation/994c810e-d519-4213-8cd9-e3a37e0e046d)
+
+```
++------------------------+------------------------+--------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------+-----+----------+
+| function               | caller_name            | caller_address                             | fx_paths                                                                                                                         | action_ids                                                         | bip | tx_index |
++------------------------+------------------------+--------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------+-----+----------+
+| Authorizer/revokeRoles | EOA/keepers/v3_fee_bot | 0x74E283B985EA76c55C8B48d6bD1067a418188424 | 20250503-v3-protocol-fee-sweeper-v2/ProtocolFeeSweeper/sweepProtocolFeesForWrappedToken(address,address,uint256,uint256,address) | 0x00d2a3463fdb96359d21e38b6b564b93a1b869bbb3cbaa1c73510d0b103659d6 | N/A |    0     |
+|                        |                        |                                            | 20250228-v3-protocol-fee-sweeper/ProtocolFeeSweeper/sweepProtocolFeesForToken(address,address,uint256,uint256,address)           | 0x40ee140b57ea1dd1a1d08e4a35b764ed0e65dc70ddb51bcb4ac474358f6b213c |     |          |
+|                        |                        |                                            | 20250503-v3-protocol-fee-sweeper-v2/ProtocolFeeSweeper/sweepProtocolFeesForToken(address,address,uint256,uint256,address)        | 0x948915f00181e892799c0395cd771a3e2799fa1b93083824be21aabd4aa8f344 |     |          |
++------------------------+------------------------+--------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------+-----+----------+
+```
